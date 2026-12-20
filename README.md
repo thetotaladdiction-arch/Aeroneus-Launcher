@@ -70,7 +70,10 @@ Choose the existing game folder and let Aeroneus check it. If it reports a confl
 <details>
 <summary><strong>An update was interrupted</strong></summary>
 
-Close the game, reopen Aeroneus from the same folder and follow the recovery notice. Check **Updates** for launcher recovery or the **Stellar Blade** page for Mod Suite recovery. Keep your previous version and backups until the issue is resolved.
+Close the game and keep your backups.
+
+- **Aeroneus still opens.** Reopen it from the same folder. Follow the recovery notice under **Updates** for the launcher or **Stellar Blade** for Mod Suite.
+- **`Aeroneus.exe` is missing or won’t open.** Leave the `Aeroneus` folder and the `.Aeroneus-update` folder beside it in place. Don’t extract a new ZIP over either folder. [Get help with recovery](https://github.com/thetotaladdiction-arch/Aeroneus-Launcher/issues/new?template=launcher.md). Include the last step you completed and any error message. Keep saves and personal file paths private.
 
 </details>
 
